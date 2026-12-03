@@ -8,34 +8,29 @@
 body {
     margin-left: auto;
     margin-right: auto;
-    background-color: #CEF7FF;
+    background-color: #5798a5;
     text-align: center;
     font-family: "Abaddon Bold";
 }
 
-h1 {
+h1, h2, h3, p {
     font-weight: 400;
     font-style: normal;
     color: rgb(21, 53, 95);
+}
+
+h1 {
     font-size: 40px;
     margin: 40px;
 }
 
 h2, h3 {
-    /* Hilde Sharp Regular */
-    font-weight: 400;
-    font-style: normal;
-    color: rgb(21, 53, 95);
     font-size: 25px;
     
 }
 
 p {
-    /* PF Reminder Regular */
-    font-weight: 400;
-    font-style: normal;
     font-size: large;
-    color: rgb(21, 53, 95);
 }
 
 a {
@@ -43,7 +38,6 @@ a {
 }
 
 img {
-
     width: 200px;
     height: 200px;
     margin: auto;
@@ -55,13 +49,16 @@ img {
     object-fit: auto;
 }
 
-.navbar ul{
+.navbar ul {
     list-style-type: none;
     background-color: rgb(182, 241, 243);
     padding: 20px;
     margin: auto;
     display: flex;
     justify-content: space-evenly;
+    border: 10px solid rgb(142, 226, 228);
+    border-radius: 12px;
+    width: 90%;
 }
 
 .navbar a {
@@ -92,15 +89,10 @@ img {
     width: 10em;
     text-align: justify;
     word-spacing: 2px;
-    font-size: 2.5vw;
+    font-size: 2.5cqw; /* 2.5% of .chat-merchant's width, so text scales with the bubble */
     height: auto;
     padding-left: 61%;
     padding-top: 13.5%;
-}
-
-.chat-bubble img {
-    width: 100%;
-    height: auto;
 }
 
 .merchant-pere {
@@ -108,11 +100,28 @@ img {
     line-height: 0; /* removes the small gap under the image */
 }
 
+.chat-bubble img {
+    width: 100%;
+    height: auto;
+}
+
+/* shared frame for the bubble + merchant images, so both line up on the same box */
+.chat-merchant {
+    position: relative; /* absolute children (bubble, chat, button) measure against this box */
+    width: 75%;
+    margin: 10px auto; /* auto left/right centers it */
+    border: 30px solid rgb(142, 226, 228);
+    border-radius: 40px;
+    overflow: hidden; /* clips the image to the rounded inner corners */
+    container-type: inline-size; /* lets #chat use cqw units based on this box's width */
+}
+
 .merchant-pere img {
     /* override the global 200x200 img rule */
     width: 100%;
     height: auto; /* keeps the 16:9 ratio, so no squishing */
     margin: 0;
+    display: block;
 }
 
 .store {
@@ -120,14 +129,14 @@ img {
     margin-left: auto;
     margin-right: auto;
     padding: 5px;
-    border: 8px solid rgb(142, 226, 228);
-    border-top: 10px;
+    border: 15px solid rgb(142, 226, 228);
+    border-radius: 17px;
+    width: 90%;
 }
 
 .channels {
-    background-color: rgb(191, 253, 255);
+    /* background-color: rgb(142, 226, 228); */
     padding: 10px;
-
 }
 
 /* .top, .logo {
@@ -151,7 +160,8 @@ img {
     align-items: center;
     display: inline-block;
     margin: 2px 2px 2px 2px;
-    border: 5px solid rgb(191, 253, 255);
+    border: 7px solid rgb(142, 226, 228);
+    border-radius: 9px;
 }
 
 .product a {
