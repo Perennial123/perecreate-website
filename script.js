@@ -1,6 +1,6 @@
 const char_name = "Pere / Susie Yang:";
 const chats = [
-    "Welcome to Pere Merchant Shop! Take a look at all the goodies.",
+    "Welcome to Pere/Susie's Merchant Shop! Take a look at all the goodies.",
     "Hopefully you are having a good time taking a tour around here.",
     "Do you know all the easter eggs in this website? If not, explore the place a little!",
     "You do know that clicking the chat repeatedly only brings you back to the old chats right?",

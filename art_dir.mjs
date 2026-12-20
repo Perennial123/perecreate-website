@@ -1,4 +1,4 @@
-// Node script: run `node art_dir.mjs` from the project folder after adding images.
+// Run 'node art_dir.mjs' in terminal from the project folder after adding images.
 // It reads the Artworks folders and writes art_dir.js for the browser.
 import { readdirSync, writeFileSync } from 'fs';
 import sharp from 'sharp';

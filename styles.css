@@ -4,6 +4,11 @@
     src: url("gamified_text_font/Abaddon Bold.ttf") format("truetype");
 }
 
+@font-face {
+    font-family: "Abaddon Light";
+    src: url("gamified_text_font/Abaddon Light.ttf") format("truetype");
+}
+
 
 body {
     margin-left: auto;
@@ -11,11 +16,11 @@ body {
     background-color: #5798a5;
     text-align: center;
     font-family: "Abaddon Bold";
+    overflow-x: hidden;
 }
 
 h1, h2, h3, p {
     font-weight: 400;
-    font-style: normal;
     color: rgb(21, 53, 95);
 }
 
@@ -30,7 +35,7 @@ h2, h3 {
 }
 
 p {
-    font-size: large;
+    font-size: 16px;
 }
 
 a {
@@ -52,12 +57,12 @@ img {
 .navbar ul {
     list-style-type: none;
     background-color: rgb(182, 241, 243);
-    padding: 20px;
+    padding: 12px;
     margin: auto;
     display: flex;
     justify-content: space-evenly;
-    border: 10px solid rgb(142, 226, 228);
-    border-radius: 12px;
+    border: 8px solid rgb(142, 226, 228);
+    border-radius: 10px;
     width: 90%;
 }
 
@@ -124,10 +129,11 @@ img {
     display: block;
 }
 
-.store {
+.store, .about-class, .research-class {
     background-color:rgb(182, 241, 243);
-    margin-left: auto;
-    margin-right: auto;
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin: 10px;
     padding: 5px;
     border: 15px solid rgb(142, 226, 228);
     border-radius: 17px;
